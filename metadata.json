@@ -1,0 +1,8 @@
+{
+  "name": "Tecno social ",
+  "description": "Sistema de interfaz fácil, legible y de alto contraste para adultos mayores, usable en pantalla completa o como aplicación de inicio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
